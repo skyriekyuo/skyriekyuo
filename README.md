@@ -1,21 +1,44 @@
 ﻿<div align="center">
 
+![Skyriekyuo Console Automation Lab](assets/profile_banner.gif)
+
 # Sunset & Aqua Blue Console Automation Ecosystem
 
-**One-click PowerShell & Python (`Pillow`) storage builders, custom themes, cheat templates, and interactive web simulators for every major handheld and home console.**
+**PowerShell 7** • **Python 3 + Pillow** • **Retro & Modern Hardware Automation**
 
----
-
-| Console Family | Repository | Live Interactive Simulator |
-| :--- | :--- | :--- |
-| **Nintendo 3DS & 2DS** *(All 6 Models)* | [AquaBlue-3DS-Suite-OR-ANY-MODEL](https://github.com) | [Launch 3DS Simulator](https://github.io) |
-| **PlayStation Portable** *(1000–3000, Go, Street)* | [PSP-Sunset-Aqua-Suite](https://github.com) | [Launch PSP Simulator](https://github.io) |
-| **Nintendo Switch** *(V1, V2, Lite, OLED)* | [Switch-Sunset-Aqua-Suite](https://github.com) | [Launch Switch Simulator](https://github.io) |
-| **PlayStation Vita & PS TV** *(OLED, Slim, VTE)* | [PSVita-Sunset-Aqua-Suite](https://github.com) | [Launch Vita Simulator](https://github.io) |
-| **Universal Handhelds** *(Steam Deck, Ally, Miyoo, Anbernic)* | [Universal-Retro-Modern-Suite](https://github.com) | [Launch Handheld Simulator](https://github.io) |
-| **Home Consoles** *(Wii, Wii U, PS2, PS3, Xbox, Dreamcast)* | [Home-Console-Sunset-Aqua-Suite](https://github.com) | [Launch Console Simulator](https://github.io) |
-
-| **Classic ODE & Flashcarts** *(DSi, PS1 xStation, Saturn Saroo, EverDrive)* | [Classic-ODE-Flashcart-Suite](https://github.com) | [Launch ODE Simulator](https://github.io) |
+**[Launch Central Web Portal](https://skyriekyuo.github.io/skyriekyuo/)** • **[Download Windows Desktop GUI App (.exe)](https://github.com/skyriekyuo/skyriekyuo/releases/latest/download/Console_Suite_Launcher.exe)** • **[Download Python Launcher (.py)](https://githubusercontent.com/skyriekyuo/skyriekyuo/main/Console_Suite_Launcher.py)**
 
 </div>
 
+---
+
+## Complete 7-Suite Console Ecosystem
+
+| Console Family | Repository | Live Web Simulator | What It Automates |
+| :--- | :--- | :--- | :--- |
+| **Nintendo 3DS & 2DS *(All 6 Models)*** | [AquaBlue-3DS-Suite-OR-ANY-MODEL](https://github.com/skyriekyuo/AquaBlue-3DS-Suite-OR-ANY-MODEL) | [Launch Simulator](https://skyriekyuo.github.io/AquaBlue-3DS-Suite-OR-ANY-MODEL/) | 256 GB FAT32 builder, BGR888 splashes, 1:1 GBA borders, 51+ badges & GM9 failsafes |
+| **PlayStation Portable *(1000–3000, Go, Street)*** | [PSP-Sunset-Aqua-Suite](https://github.com/skyriekyuo/PSP-Sunset-Aqua-Suite) | [Launch Simulator](https://skyriekyuo.github.io/PSP-Sunset-Aqua-Suite/) | ARK-4 cIPL layout, CWCheat plugins, Categories Lite & 480x272 XMB wallpapers |
+| **Nintendo Switch *(V1, V2, Lite, OLED)*** | [Switch-Sunset-Aqua-Suite](https://github.com/skyriekyuo/Switch-Sunset-Aqua-Suite) | [Launch Simulator](https://skyriekyuo.github.io/Switch-Sunset-Aqua-Suite/) | Hekate + Atmosphere emuMMC isolation, DNS MITM & 1280x720 boot logos |
+| **PlayStation Vita & PS TV *(OLED, Slim, VTE)*** | [PSVita-Sunset-Aqua-Suite](https://github.com/skyriekyuo/PSVita-Sunset-Aqua-Suite) | [Launch Simulator](https://skyriekyuo.github.io/PSVita-Sunset-Aqua-Suite/) | HENkaku Enso, SD2Vita, Adrenaline PSP/PS1, VitaCheat & 960x544 wallpapers |
+| **Universal Handhelds *(Steam Deck, Ally, Miyoo)*** | [Universal-Retro-Modern-Suite](https://github.com/skyriekyuo/Universal-Retro-Modern-Suite) | [Launch Simulator](https://skyriekyuo.github.io/Universal-Retro-Modern-Suite/) | 19-system Roms/BIOS builder for OnionOS, muOS, EmuDeck & ES-DE |
+| **Home Consoles *(GameCube, Wii/U, PS2–5, Xbox)*** | [Home-Console-Sunset-Aqua-Suite](https://github.com/skyriekyuo/Home-Console-Sunset-Aqua-Suite) | [Launch Simulator](https://skyriekyuo.github.io/Home-Console-Sunset-Aqua-Suite/) | 12 console builders: Swiss, Aroma, OPL, Evilnat, GoldHEN, Dev Mode & GDEMU |
+| **Classic ODEs & Flashcarts *(DSi, PS1, Saturn)*** | [Classic-ODE-Flashcart-Suite](https://github.com/skyriekyuo/Classic-ODE-Flashcart-Suite) | [Launch Simulator](https://skyriekyuo.github.io/Classic-ODE-Flashcart-Suite/) | Unlaunch, xStation, Saroo, EverDrive & EZ-Flash SD builders |
+
+---
+
+## Live GitHub Analytics & Contribution Graph
+
+<div align="center">
+
+<img src="https://vercel.app" alt="GitHub Stats" height="170" /> <img src="https://vercel.app" alt="Top Languages" height="170" />
+
+<img src="https://vercel.app" alt="Contribution Activity Graph" />
+
+</div>
+
+---
+
+## Key Highlights Across All Suites
+- **Hands-Free First-Time Setup:** Every repository includes `scripts/setup_env.ps1` and `SETUP_WINDOWS_TOOLS.md` to configure PowerShell, Python 3, and Pillow automatically.
+- **Switchable Sunset & Aqua Blue Aesthetic:** Every live GitHub Pages site features an interactive Sunset & Aqua Blue simulator.
+- **Automated Pre-Push Guardrails:** Every repository enforces local `.git/hooks/pre-push` screening and `SECURITY.md` compliance.
