@@ -16,7 +16,7 @@
 
 | Console Family | Repository | Live Web Simulator | What It Automates |
 | :--- | :--- | :--- | :--- |
-| **Nintendo 3DS & 2DS *(All 6 Models)*** | [AquaBlue-3DS-Suite-OR-ANY-MODEL](https://github.com/skyriekyuo/AquaBlue-3DS-Suite-OR-ANY-MODEL) | [Launch Simulator](https://skyriekyuo.github.io/AquaBlue-3DS-Suite-OR-ANY-MODEL/) | 256 GB FAT32 builder, BGR888 splashes, 1:1 GBA borders, 51+ badges & GM9 failsafes |
+| **Nintendo 3DS & 2DS *(All 6 Models)*** | [AquaBlue-3DS-Suite-OR-ANY-MODEL](https://github.com/skyriekyuo/AquaBlue-3DS-Suite-OR-ANY-MODEL) | [Launch Simulator] (https://skyriekyuo.github.io/AquaBlue-3DS-Suite-OR-ANY-MODEL/) | 256 GB FAT32 builder, BGR888 splashes, 1:1 GBA borders, 51+ badges & GM9 failsafes |
 | **PlayStation Portable *(1000–3000, Go, Street)*** | [PSP-Sunset-Aqua-Suite](https://github.com/skyriekyuo/PSP-Sunset-Aqua-Suite) | [Launch Simulator](https://skyriekyuo.github.io/PSP-Sunset-Aqua-Suite/) | ARK-4 cIPL layout, CWCheat plugins, Categories Lite & 480x272 XMB wallpapers |
 | **Nintendo Switch *(V1, V2, Lite, OLED)*** | [Switch-Sunset-Aqua-Suite](https://github.com/skyriekyuo/Switch-Sunset-Aqua-Suite) | [Launch Simulator](https://skyriekyuo.github.io/Switch-Sunset-Aqua-Suite/) | Hekate + Atmosphere emuMMC isolation, DNS MITM & 1280x720 boot logos |
 | **PlayStation Vita & PS TV *(OLED, Slim, VTE)*** | [PSVita-Sunset-Aqua-Suite](https://github.com/skyriekyuo/PSVita-Sunset-Aqua-Suite) | [Launch Simulator](https://skyriekyuo.github.io/PSVita-Sunset-Aqua-Suite/) | HENkaku Enso, SD2Vita, Adrenaline PSP/PS1, VitaCheat & 960x544 wallpapers |
