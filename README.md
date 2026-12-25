@@ -43,3 +43,5 @@
 - **Switchable Sunset & Aqua Blue Aesthetic:** Every live GitHub Pages site features an interactive Sunset & Aqua Blue simulator.
 - **Automated Pre-Push Guardrails:** Every repository enforces local `.git/hooks/pre-push` screening and `SECURITY.md` compliance.
 
+
+- **[Support on Ko-fi (https://ko-fi.com/YOUR_KOFI_HANDLE)](https://ko-fi.com/YOUR_KOFI_HANDLE)**
