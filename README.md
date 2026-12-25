@@ -30,9 +30,9 @@
 
 <div align="center">
 
-<img src="https://vercel.app" alt="GitHub Stats" height="170" /> <img src="https://vercel.app" alt="Top Languages" height="170" />
+<img src="https://github-readme-stats.vercel.app/api?username=skyriekyuo&show_icons=true&bg_color=120624&title_color=FF9E00&text_color=FFE8A3&icon_color=00D4E8&border_color=FF9E00" alt="GitHub Stats" height="170" /> <img src="https://github-readme-stats.vercel.app/api?username=skyriekyuo&show_icons=true&bg_color=120624&title_color=FF9E00&text_color=FFE8A3&icon_color=00D4E8&border_color=FF9E00" alt="Top Languages" height="170" />
 
-<img src="https://vercel.app" alt="Contribution Activity Graph" />
+<img src="https://github-readme-stats.vercel.app/api?username=skyriekyuo&show_icons=true&bg_color=120624&title_color=FF9E00&text_color=FFE8A3&icon_color=00D4E8&border_color=FF9E00" alt="Contribution Activity Graph" />
 
 </div>
 
@@ -42,3 +42,4 @@
 - **Hands-Free First-Time Setup:** Every repository includes `scripts/setup_env.ps1` and `SETUP_WINDOWS_TOOLS.md` to configure PowerShell, Python 3, and Pillow automatically.
 - **Switchable Sunset & Aqua Blue Aesthetic:** Every live GitHub Pages site features an interactive Sunset & Aqua Blue simulator.
 - **Automated Pre-Push Guardrails:** Every repository enforces local `.git/hooks/pre-push` screening and `SECURITY.md` compliance.
+
