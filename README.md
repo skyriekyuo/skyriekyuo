@@ -1,78 +1,53 @@
-﻿<div align="center">
+﻿# skyriekyuo
 
-![Skyriekyuo Console Automation Lab](assets/profile_banner.gif)
+Open-source PowerShell automation, zero-data local console streaming, PC-speed SD/USB batch loading, and wireless OTA firmware updating maintained by **[skyriekyuo](https://github.com/skyriekyuo)**.
 
-# Sunset & Aqua Blue Console Automation Ecosystem
+- **Live Website & QR Code Hub:** [https://skyriekyuo.github.io/](https://skyriekyuo.github.io/)
+- **Verified Release Bundles & SHA-256 Checksums:** [https://github.com/skyriekyuo/skyriekyuo/releases/latest](https://github.com/skyriekyuo/skyriekyuo/releases/latest)
+- **Legal & DMCA Safe-Harbor Policy:** [DMCA_AND_LEGAL_NOTICE.md](DMCA_AND_LEGAL_NOTICE.md)
 
-**PowerShell 7** • **Python 3 + Pillow** • **Retro & Modern Hardware Automation**
+## Verified Scripts Included in This Repository
+- **`.\Build-NativeExes.ps1`** — Verified PowerShell automation script
+- **`.\Console-Toolkit.ps1`** — Verified PowerShell automation script
+- **`.\Fast-BatchLoader.ps1`** — Verified PowerShell automation script
+- **`.\Native-GitHubEngine.ps1`** — Verified PowerShell automation script
+- **`.\New-RepoScript.ps1`** — Verified PowerShell automation script
+- **`.\Omni-Hub.ps1`** — Verified PowerShell automation script
+- **`.\Send-3dsFbiZeroData.ps1`** — Verified PowerShell automation script
+- **`.\Setup-Device.ps1`** — Verified PowerShell automation script
+- **`.\Sync-ConsoleSaves.ps1`** — Verified PowerShell automation script
+- **`.\Update-AllConsoles.ps1`** — Verified PowerShell automation script
+- **`.\ZeroData-Universal-Streamer.ps1`** — Verified PowerShell automation script
 
-**[Launch Central Web Portal](https://skyriekyuo.github.io/skyriekyuo/)** • **[Download Windows Desktop GUI App (.exe)](https://github.com/skyriekyuo/skyriekyuo/releases/latest/download/Console_Suite_Launcher.exe)** • **[Download Python Launcher (.py)](https://githubusercontent.com/skyriekyuo/skyriekyuo/main/Console_Suite_Launcher.py)**
+## Step-by-Step Quick Start Guide
 
-</div>
+### 1. One-Line Windows Installation
+```powershell
+irm https://raw.githubusercontent.com/skyriekyuo/MultiConsole-PowerShell-Suite/master/bootstrap.ps1 | iex
+```
 
----
+### 2. Fast PC-Speed Batch Loading (`fastload` — ~30–100+ MB/s)
+1. Insert your console's microSD card or external USB drive into your Windows PC.
+2. Run `fastload` (or `fastload -Platform 3DS`, `Switch`, `Xbox`, `PlayStation`, `VitaPSP`, `RetroSD`, or `niche` for Dreamcast/Saturn/PS1 ODE/Flipper Zero).
+3. For Nintendo 3DS, `fastload` uses `custom-install` + **3DSBank** (bypassing the 300-title Home Menu cap)—run `custom-install-finalize` in the Homebrew Launcher afterward.
 
-## Complete 7-Suite Console Ecosystem
+### 3. Zero-Data Local Wi-Fi Streaming (`stream` & `fbi3ds` — `0 MB` Cellular Data)
+1. Turn on Windows **Mobile hotspot** (set **Network band** to **2.4 GHz** for 3DS) and connect your console (`192.168.137.x`).
+2. Open **FBI -> Remote Install -> Receive URLs** on 3DS (keep lid open), **DBI -> Install from HTTP** on Switch, or **VitaShell** on Vita.
+3. Run `fbi3ds` or `stream` in PowerShell to stream SHA-256 deduplicated files without Admin rights.
 
-| Console Family | Repository | Live Web Simulator | What It Automates |
-| :--- | :--- | :--- | :--- |
-| **Nintendo 3DS & 2DS *(All 6 Models)*** | [AquaBlue-3DS-Suite-OR-ANY-MODEL](https://github.com/skyriekyuo/AquaBlue-3DS-Suite-OR-ANY-MODEL) | [Launch Simulator] (https://skyriekyuo.github.io/AquaBlue-3DS-Suite-OR-ANY-MODEL/) | 256 GB FAT32 builder, BGR888 splashes, 1:1 GBA borders, 51+ badges & GM9 failsafes |
-| **PlayStation Portable *(1000–3000, Go, Street)*** | [PSP-Sunset-Aqua-Suite](https://github.com/skyriekyuo/PSP-Sunset-Aqua-Suite) | [Launch Simulator](https://skyriekyuo.github.io/PSP-Sunset-Aqua-Suite/) | ARK-4 cIPL layout, CWCheat plugins, Categories Lite & 480x272 XMB wallpapers |
-| **Nintendo Switch *(V1, V2, Lite, OLED)*** | [Switch-Sunset-Aqua-Suite](https://github.com/skyriekyuo/Switch-Sunset-Aqua-Suite) | [Launch Simulator](https://skyriekyuo.github.io/Switch-Sunset-Aqua-Suite/) | Hekate + Atmosphere emuMMC isolation, DNS MITM & 1280x720 boot logos |
-| **PlayStation Vita & PS TV *(OLED, Slim, VTE)*** | [PSVita-Sunset-Aqua-Suite](https://github.com/skyriekyuo/PSVita-Sunset-Aqua-Suite) | [Launch Simulator](https://skyriekyuo.github.io/PSVita-Sunset-Aqua-Suite/) | HENkaku Enso, SD2Vita, Adrenaline PSP/PS1, VitaCheat & 960x544 wallpapers |
-| **Universal Handhelds *(Steam Deck, Ally, Miyoo)*** | [Universal-Retro-Modern-Suite](https://github.com/skyriekyuo/Universal-Retro-Modern-Suite) | [Launch Simulator](https://skyriekyuo.github.io/Universal-Retro-Modern-Suite/) | 19-system Roms/BIOS builder for OnionOS, muOS, EmuDeck & ES-DE |
-| **Home Consoles *(GameCube, Wii/U, PS2–5, Xbox)*** | [Home-Console-Sunset-Aqua-Suite](https://github.com/skyriekyuo/Home-Console-Sunset-Aqua-Suite) | [Launch Simulator](https://skyriekyuo.github.io/Home-Console-Sunset-Aqua-Suite/) | 12 console builders: Swiss, Aroma, OPL, Evilnat, GoldHEN, Dev Mode & GDEMU |
-| **Classic ODEs & Flashcarts *(DSi, PS1, Saturn)*** | [Classic-ODE-Flashcart-Suite](https://github.com/skyriekyuo/Classic-ODE-Flashcart-Suite) | [Launch Simulator](https://skyriekyuo.github.io/Classic-ODE-Flashcart-Suite/) | Unlaunch, xStation, Saroo, EverDrive & EZ-Flash SD builders |
+### 4. Wireless OTA Firmware & Homebrew Updates (`update`)
+1. Open **ftpd** on 3DS (`5000`), **DBI FTP** on Switch (`6000`), or **VitaShell FTP** on Vita (`1337`).
+2. Run `update` in PowerShell to pull the latest official CFW release and install it without overwriting games or saves.
 
----
-
-## Live GitHub Analytics & Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=skyriekyuo&show_icons=true&bg_color=120624&title_color=FF9E00&text_color=FFE8A3&icon_color=00D4E8&border_color=FF9E00" alt="GitHub Stats" height="170" /> <img src="https://github-readme-stats.vercel.app/api?username=skyriekyuo&show_icons=true&bg_color=120624&title_color=FF9E00&text_color=FFE8A3&icon_color=00D4E8&border_color=FF9E00" alt="Top Languages" height="170" />
-
-<img src="https://github-readme-stats.vercel.app/api?username=skyriekyuo&show_icons=true&bg_color=120624&title_color=FF9E00&text_color=FFE8A3&icon_color=00D4E8&border_color=FF9E00" alt="Contribution Activity Graph" />
-
-</div>
-
----
-
-## Key Highlights Across All Suites
-- **Hands-Free First-Time Setup:** Every repository includes `scripts/setup_env.ps1` and `SETUP_WINDOWS_TOOLS.md` to configure PowerShell, Python 3, and Pillow automatically.
-- **Switchable Sunset & Aqua Blue Aesthetic:** Every live GitHub Pages site features an interactive Sunset & Aqua Blue simulator.
-- **Automated Pre-Push Guardrails:** Every repository enforces local `.git/hooks/pre-push` screening and `SECURITY.md` compliance.
-
-
-
-## Universal Zero-Data, Zero-Admin Console Streaming
-See [ZERO_DATA_TRANSFER_METHODS.md](ZERO_DATA_TRANSFER_METHODS.md) and run `ZeroData-Universal-Streamer.ps1` (global alias `stream`) to deduplicate files by SHA-256 and stream them over an offline hotspot without Admin rights.
-
-
-
-
-
-
-
-## Wireless Over-The-Air (OTA) Firmware & Homebrew Updates (`update`)
-Update custom firmware and core receiver apps wirelessly over your local Wi-Fi or 2.4 GHz Windows Mobile Hotspot **without removing SD cards** and **without affecting installed games, saves, or themes**:
-
-1. **Open the FTP receiver on your console:**
-   - **Nintendo 3DS / 2DS:** Launch **ftpd** (port `5000`).
-   - **Nintendo Switch:** Open **DBI** -> **Run FTP server** (port `6000`).
-   - **PS Vita:** Open **VitaShell** and press **Select** (port `1337`).
-2. **Run `update` in PowerShell:**
-   ```powershell
-   update                 # Auto-detects any active console on your hotspot/LAN and updates CFW
-   update -Console 3DS    # Targets Nintendo 3DS (updates Luma3DS boot.firm & boot.3dsx)
-   update -Console Switch # Targets Nintendo Switch (updates Atmosphere)
-   update -Console Vita   # Targets PS Vita (stages latest VitaShell.vpk)
-   ```
-3. **Reboot the console:** Your games, save data, and Home Menu layout remain 100% untouched.
-
-## High-Speed PC-Side Batch Loading (`fastload` — ~30–100+ MB/s)
-Bypass slow handheld Wi-Fi chips for large game libraries by running `fastload` with your console's SD card or USB drive connected to your PC:
-- **Nintendo 3DS / 2DS (`fastload -Platform 3DS`):** Uses `custom-install` on your PC CPU (~30 MB/s) + **3DSBank** (bypassing the 300-title Home Menu cap), followed by a 3-second `custom-install-finalize` run on the 3DS.
-- **Nintendo Switch (`fastload -Platform Switch`):** Deduplicates and batch-stages `.nsp` / `.nsz` / `.xci` files for DBI.
-- **Xbox Series X|S (`fastload -Platform Xbox`):** Unlocks external USB 3.1 NVMe SSDs via `icacls` (`S-1-15-2-1`) and stages ROMs/ISOs at full USB speed.
-- **PS5 / PS4 / Vita / PSP / Retro (`fastload -Platform PlayStation` / `VitaPSP` / `RetroSD`):** Auto-formats and populates `packages/`, `vpk/`, `ISO/`, `DVD/`, `wbfs/`, and `Roms/`.
+### 5. Complete Global Command Reference
+| Command | Function |
+| :--- | :--- |
+| `omni` | Launch the Master Control Center menu. |
+| `fastload` | Batch-install games at full PC SD/USB speed (~30–100+ MB/s). |
+| `stream` / `fbi3ds` | Stream deduplicated files over local Wi-Fi with `0 MB` mobile data. |
+| `update` / `tune` | Wirelessly update CFW (`update`) or stage overclock/resolution profiles (`tune`). |
+| `console` / `ps5` / `devices` / `alldevices` / `niche` | Target specific modern, retro, VR, FPGA, or ODE hardware. |
+| `setup` / `saves` / `newscript` / `clean` | Stage CFW, back up saves, scaffold new scripts, or clean duplicates. |
+| `heal` / `status` / `ghnative` | Self-heal repos, inspect CI runs, and query GitHub natively. |
+| `both` / `banish` | Start or pause background GitHub sync guardians. |
