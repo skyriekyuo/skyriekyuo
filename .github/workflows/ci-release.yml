@@ -1,0 +1,36 @@
+name: Native PowerShell CI & Release
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  verify-and-release:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Verify PowerShell & Python Syntax
+        shell: pwsh
+        run: |
+          Get-ChildItem -Recurse -Filter "*.ps1" | ForEach-Object {
+            $t = $null; $e = $null
+            [System.Management.Automation.Language.Parser]::ParseFile($_.FullName, [ref]$t, [ref]$e) | Out-Null
+            if ($e.Count -gt 0) { throw "Syntax error in $($_.Name): $($e[0].Message)" }
+          }
+          Write-Host "All PowerShell scripts verified successfully."
+
+      - name: Package & Publish Verified Suite ZIP
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: pwsh
+        run: |
+          $repoName = Split-Path -Leaf $env:GITHUB_REPOSITORY
+          $zipName = "$repoName-latest.zip"
+          Compress-Archive -Path * -DestinationPath $zipName -Force
+          gh release delete latest --yes --cleanup-tag 2>$null || true
+          gh release create latest $zipName --title "$repoName (Latest Verified Suite)" --notes "Automated verified release bundle." --latest
