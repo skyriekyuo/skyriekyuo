@@ -1,4 +1,4 @@
-﻿# skyriekyuo
+# skyriekyuo
 
 Open-source PowerShell automation, zero-data local console streaming, PC-speed SD/USB batch loading, and wireless OTA firmware updating maintained by **[skyriekyuo](https://github.com/skyriekyuo)**.
 
@@ -60,3 +60,15 @@ irm https://raw.githubusercontent.com/skyriekyuo/MultiConsole-PowerShell-Suite/m
 | **Xbox Series X\|S** | `ALL APPLICATION PACKAGES` (`S-1-15-2-1`) ACL | Applied automatically via `icacls` when running `fastload -Platform Xbox`. |
 | **PS5 / PS4 / Vita / PSP** | None required on PC | Uses `etaHEN`/`GoldHEN` (PS5/PS4) or `NoNpDrm`/`0syscall6` (Vita) directly. |
 | **PS1 / PS2 / Saturn / Dreamcast** | Console BIOS dumps (`scph*.bin`, `dc_boot.bin`, etc.) | Place your legally dumped BIOS files in `BIOS/` on your SD/USB drive. |
+
+---
+
+## SAGA-CT & Sunset Ecosystem Repositories
+- **[SAGA-CT-Ubuntu-iOS](https://github.com/skyriekyuo/SAGA-CT-Ubuntu-iOS)** — 3D J.A.R.V.I.S. iOS Spatial OS + Android Hardware Bridge + Dual-Core Ubuntu Linux (Angel & Daemon)
+- **[skyriekyuo](https://github.com/skyriekyuo/skyriekyuo)** — Central Automation Ecosystem Hub & Unified Desktop Launcher
+- **[Universal-Retro-Modern-Suite](https://github.com/skyriekyuo/Universal-Retro-Modern-Suite)** — Multi-System Automation, Angel/Omni Engines & Handheld Builders
+- **[Home-Console-Sunset-Aqua-Suite](https://github.com/skyriekyuo/Home-Console-Sunset-Aqua-Suite)** — Home Console Automation & Zero-Data Streaming
+- **[Switch-Sunset-Aqua-Suite](https://github.com/skyriekyuo/Switch-Sunset-Aqua-Suite)** — Nintendo Switch Automation & OTA Suite
+- **[PSVita-Sunset-Aqua-Suite](https://github.com/skyriekyuo/PSVita-Sunset-Aqua-Suite)** — PlayStation Vita Automation Suite
+- **[PSP-Sunset-Aqua-Suite](https://github.com/skyriekyuo/PSP-Sunset-Aqua-Suite)** — PlayStation Portable Automation Suite
+- **[Classic-ODE-Flashcart-Suite](https://github.com/skyriekyuo/Classic-ODE-Flashcart-Suite)** — Classic ODE & Flashcart Automation Suite
