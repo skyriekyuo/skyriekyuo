@@ -1,3 +1,5 @@
+![SKYRIEKYUO ECOSYSTEM Banner](assets/banner.svg)
+
 # skyriekyuo
 
 Open-source PowerShell automation, zero-data local console streaming, PC-speed SD/USB batch loading, and wireless OTA firmware updating maintained by **[skyriekyuo](https://github.com/skyriekyuo)**.
@@ -7,17 +9,17 @@ Open-source PowerShell automation, zero-data local console streaming, PC-speed S
 - **Legal & DMCA Safe-Harbor Policy:** [DMCA_AND_LEGAL_NOTICE.md](DMCA_AND_LEGAL_NOTICE.md)
 
 ## Verified Scripts Included in This Repository
-- **`.\Build-NativeExes.ps1`** — Verified PowerShell automation script
-- **`.\Console-Toolkit.ps1`** — Verified PowerShell automation script
-- **`.\Fast-BatchLoader.ps1`** — Verified PowerShell automation script
-- **`.\Native-GitHubEngine.ps1`** — Verified PowerShell automation script
-- **`.\New-RepoScript.ps1`** — Verified PowerShell automation script
-- **`.\Omni-Hub.ps1`** — Verified PowerShell automation script
-- **`.\Send-3dsFbiZeroData.ps1`** — Verified PowerShell automation script
-- **`.\Setup-Device.ps1`** — Verified PowerShell automation script
-- **`.\Sync-ConsoleSaves.ps1`** — Verified PowerShell automation script
-- **`.\Update-AllConsoles.ps1`** — Verified PowerShell automation script
-- **`.\ZeroData-Universal-Streamer.ps1`** — Verified PowerShell automation script
+- **`.\Build-NativeExes.ps1`** â€” Verified PowerShell automation script
+- **`.\Console-Toolkit.ps1`** â€” Verified PowerShell automation script
+- **`.\Fast-BatchLoader.ps1`** â€” Verified PowerShell automation script
+- **`.\Native-GitHubEngine.ps1`** â€” Verified PowerShell automation script
+- **`.\New-RepoScript.ps1`** â€” Verified PowerShell automation script
+- **`.\Omni-Hub.ps1`** â€” Verified PowerShell automation script
+- **`.\Send-3dsFbiZeroData.ps1`** â€” Verified PowerShell automation script
+- **`.\Setup-Device.ps1`** â€” Verified PowerShell automation script
+- **`.\Sync-ConsoleSaves.ps1`** â€” Verified PowerShell automation script
+- **`.\Update-AllConsoles.ps1`** â€” Verified PowerShell automation script
+- **`.\ZeroData-Universal-Streamer.ps1`** â€” Verified PowerShell automation script
 
 ## Step-by-Step Quick Start Guide
 
@@ -26,12 +28,12 @@ Open-source PowerShell automation, zero-data local console streaming, PC-speed S
 irm https://raw.githubusercontent.com/skyriekyuo/MultiConsole-PowerShell-Suite/master/bootstrap.ps1 | iex
 ```
 
-### 2. Fast PC-Speed Batch Loading (`fastload` — ~30–100+ MB/s)
+### 2. Fast PC-Speed Batch Loading (`fastload` â€” ~30â€“100+ MB/s)
 1. Insert your console's microSD card or external USB drive into your Windows PC.
 2. Run `fastload` (or `fastload -Platform 3DS`, `Switch`, `Xbox`, `PlayStation`, `VitaPSP`, `RetroSD`, or `niche` for Dreamcast/Saturn/PS1 ODE/Flipper Zero).
-3. For Nintendo 3DS, `fastload` uses `custom-install` + **3DSBank** (bypassing the 300-title Home Menu cap)—run `custom-install-finalize` in the Homebrew Launcher afterward.
+3. For Nintendo 3DS, `fastload` uses `custom-install` + **3DSBank** (bypassing the 300-title Home Menu cap)â€”run `custom-install-finalize` in the Homebrew Launcher afterward.
 
-### 3. Zero-Data Local Wi-Fi Streaming (`stream` & `fbi3ds` — `0 MB` Cellular Data)
+### 3. Zero-Data Local Wi-Fi Streaming (`stream` & `fbi3ds` â€” `0 MB` Cellular Data)
 1. Turn on Windows **Mobile hotspot** (set **Network band** to **2.4 GHz** for 3DS) and connect your console (`192.168.137.x`).
 2. Open **FBI -> Remote Install -> Receive URLs** on 3DS (keep lid open), **DBI -> Install from HTTP** on Switch, or **VitaShell** on Vita.
 3. Run `fbi3ds` or `stream` in PowerShell to stream SHA-256 deduplicated files without Admin rights.
@@ -44,7 +46,7 @@ irm https://raw.githubusercontent.com/skyriekyuo/MultiConsole-PowerShell-Suite/m
 | Command | Function |
 | :--- | :--- |
 | `omni` | Launch the Master Control Center menu. |
-| `fastload` | Batch-install games at full PC SD/USB speed (~30–100+ MB/s). |
+| `fastload` | Batch-install games at full PC SD/USB speed (~30â€“100+ MB/s). |
 | `stream` / `fbi3ds` | Stream deduplicated files over local Wi-Fi with `0 MB` mobile data. |
 | `update` / `tune` | Wirelessly update CFW (`update`) or stage overclock/resolution profiles (`tune`). |
 | `console` / `ps5` / `devices` / `alldevices` / `niche` | Target specific modern, retro, VR, FPGA, or ODE hardware. |
@@ -64,11 +66,11 @@ irm https://raw.githubusercontent.com/skyriekyuo/MultiConsole-PowerShell-Suite/m
 ---
 
 ## SAGA-CT & Sunset Ecosystem Repositories
-- **[SAGA-CT-Ubuntu-iOS](https://github.com/skyriekyuo/SAGA-CT-Ubuntu-iOS)** — 3D J.A.R.V.I.S. iOS Spatial OS + Android Hardware Bridge + Dual-Core Ubuntu Linux (Angel & Daemon)
-- **[skyriekyuo](https://github.com/skyriekyuo/skyriekyuo)** — Central Automation Ecosystem Hub & Unified Desktop Launcher
-- **[Universal-Retro-Modern-Suite](https://github.com/skyriekyuo/Universal-Retro-Modern-Suite)** — Multi-System Automation, Angel/Omni Engines & Handheld Builders
-- **[Home-Console-Sunset-Aqua-Suite](https://github.com/skyriekyuo/Home-Console-Sunset-Aqua-Suite)** — Home Console Automation & Zero-Data Streaming
-- **[Switch-Sunset-Aqua-Suite](https://github.com/skyriekyuo/Switch-Sunset-Aqua-Suite)** — Nintendo Switch Automation & OTA Suite
-- **[PSVita-Sunset-Aqua-Suite](https://github.com/skyriekyuo/PSVita-Sunset-Aqua-Suite)** — PlayStation Vita Automation Suite
-- **[PSP-Sunset-Aqua-Suite](https://github.com/skyriekyuo/PSP-Sunset-Aqua-Suite)** — PlayStation Portable Automation Suite
-- **[Classic-ODE-Flashcart-Suite](https://github.com/skyriekyuo/Classic-ODE-Flashcart-Suite)** — Classic ODE & Flashcart Automation Suite
+- **[SAGA-CT-Ubuntu-iOS](https://github.com/skyriekyuo/SAGA-CT-Ubuntu-iOS)** â€” 3D J.A.R.V.I.S. iOS Spatial OS + Android Hardware Bridge + Dual-Core Ubuntu Linux (Angel & Daemon)
+- **[skyriekyuo](https://github.com/skyriekyuo/skyriekyuo)** â€” Central Automation Ecosystem Hub & Unified Desktop Launcher
+- **[Universal-Retro-Modern-Suite](https://github.com/skyriekyuo/Universal-Retro-Modern-Suite)** â€” Multi-System Automation, Angel/Omni Engines & Handheld Builders
+- **[Home-Console-Sunset-Aqua-Suite](https://github.com/skyriekyuo/Home-Console-Sunset-Aqua-Suite)** â€” Home Console Automation & Zero-Data Streaming
+- **[Switch-Sunset-Aqua-Suite](https://github.com/skyriekyuo/Switch-Sunset-Aqua-Suite)** â€” Nintendo Switch Automation & OTA Suite
+- **[PSVita-Sunset-Aqua-Suite](https://github.com/skyriekyuo/PSVita-Sunset-Aqua-Suite)** â€” PlayStation Vita Automation Suite
+- **[PSP-Sunset-Aqua-Suite](https://github.com/skyriekyuo/PSP-Sunset-Aqua-Suite)** â€” PlayStation Portable Automation Suite
+- **[Classic-ODE-Flashcart-Suite](https://github.com/skyriekyuo/Classic-ODE-Flashcart-Suite)** â€” Classic ODE & Flashcart Automation Suite
