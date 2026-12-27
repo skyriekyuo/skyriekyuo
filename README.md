@@ -1,3 +1,13 @@
+# skyriekyuo
+
+> **Central portal and live web hub for the SAGA-CT & Sunset Aqua multi-platform automation ecosystem.**
+
+- **Live Multi-Theme Web Portal:** [https://skyriekyuo.github.io/skyriekyuo/](https://skyriekyuo.github.io/skyriekyuo/)
+- **Step-by-Step Setup Guide:** [STEP_BY_STEP_GUIDE.md](./STEP_BY_STEP_GUIDE.md)
+- **Included UI Themes:** iOS Dark Glass | Sunset Aqua | J.A.R.V.I.S. Spatial | Ubuntu Linux | AquaBlue 3DS
+
+---
+
 ![SKYRIEKYUO ECOSYSTEM Banner](assets/banner.svg)
 
 # skyriekyuo
