@@ -1,3 +1,17 @@
+﻿![Anime-Toon 3D Banner](https://githubusercontent.com)
+
+# skyriekyuo — Anime-Toon 3D & devkitPro Native One-Time Boot Edition
+
+[![Release](https://shields.io)](https://github.com)
+[![Theme](https://shields.io)](https://github.com)
+[![Zero DIY](https://shields.io)](https://github.com)
+
+## How to See Your New Anime-Toon 3D Suite Immediately (Zero Terminal / Zero DIY)
+1. **Download the Latest One-Time Boot Bundle:** Open **[Releases -> Latest](https://github.com)** and download the **OneTimeBoot.zip** archive.
+2. **One-Click Install to SD/USB:** Extract the ZIP and double-click **Install-To-SD.bat** (or copy SD_ROOT\ directly onto your console's SD/USB drive).
+3. **Power On & Boot:** Every native configuration file, cel-shaded 3D boot splash, Home Menu theme & badge pack, compiled devkitPro 3D binary, and JRPG boot/shutdown chime activates automatically on first boot.
+
+---
 <p align="center"><img src="assets/banner.svg" alt="skyriekyuo Banner" width="100%"/></p>
 
 # Complete Step-by-Step Master Guide: SAGA-CT Tri-OS & Multi-Console Suite
